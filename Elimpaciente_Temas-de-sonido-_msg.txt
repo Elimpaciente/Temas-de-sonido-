@@ -1,0 +1,1 @@
+A diferencia del servidor de elector, este sí será un servidor supervisado. 
